@@ -1,22 +1,22 @@
-*Goal*
+## Goal
 A game that raises funding of Coastguard New Zealand.
 
-*Motivation*
+## Motivation
 Coastguard NZ operates almost entirely through donations. Funding is essential to saving lives.
 
 We can help Coastguard NZ in several ways:
-• By raising awareness of what they do (e.g. Coastguard is not the same as Surf Life Saving)
-• By drawing attention to the fact they are almost entirely funded by donations
-• By raising donations directly or indirectly
+* By raising awareness of what they do (e.g. Coastguard is not the same as Surf Life Saving)
+* By drawing attention to the fact they are almost entirely funded by donations
+* By raising donations directly or indirectly
 
-*Vision*
+## Vision
 In Christchurch, due to an earthquake we have many empty spaces which used to be occupied by buildings.
 
 Some of these spaces have become temporary homes for art projects or community spaces. Mini golf courses, a dance mat with a washing machine configured into a jukebox, or a book swap in a fridge, for example.
 
 The vision is to create a game that runs online (on the Coastguard NZ website) but also to create an installation in one of these vacant spaces where members of the public can stop to play and donate.
 
-*How to contribute*
+## How to contribute
 Contributions are welcome from all.
 
 If you want to help contribute ideas, join the discussion on Slack, visit the Projects tab in GitHub to add cards and discuss issues, or edit the wiki on GitHub.
@@ -29,7 +29,7 @@ If you want to help contribute to the public installation, please add ideas to t
 
 If you want to help play test, use the links in the topic to view the latest build of the game and leave us feedback on GitHub issues. You can also play any of our experimental Pull Requests by visiting the Netlify link attached to each.
 
-*Constraints*
+## Constraints
 To make this playable online, the payload should be small. This means limiting the size of assets wherever possible.
 
 In order to put the game in a public area, the game should be enjoyable and appropriate to both children and adults.
